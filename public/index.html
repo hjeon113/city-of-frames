@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The City of Frames</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="reader.css" />
+  </head>
+  <body>
+    <!-- Fixed Header: Gesture Guide -->
+    <header class="fixed-header">
+      <div class="gesture-bar">
+        <div class="gesture-item">
+          <span class="gesture-icon line"></span>
+          <span><strong>Scroll</strong> → Line</span>
+        </div>
+        <div class="gesture-item">
+          <span class="gesture-icon circle"></span>
+          <span><strong>Zoom</strong> → Circles</span>
+        </div>
+        <div class="gesture-item">
+          <span class="gesture-icon dot"></span>
+          <span><strong>Click/Touch</strong> → Dot</span>
+        </div>
+        <div class="gesture-item">
+          <span class="gesture-icon slit"></span>
+          <span><strong>Hover</strong> → Squares</span>
+        </div>
+      </div>
+      <p class="gesture-note">Every second, a timestamp is recorded. Every gesture leaves a mark.</p>
+    </header>
+
+    <!-- Short Intro -->
+    <section class="intro-section">
+      <h1 class="intro-title">Data Traces</h1>
+      <p class="intro-subtitle">How scrolling compresses experience into records</p>
+      <p class="intro-text">
+        As you read, your gestures are captured on a parallel screen—transformed into 
+        timestamps, lines, and marks. The act of reading becomes visible labor.
+      </p>
+    </section>
+
+    <div class="wiki-container">
+      <!-- Main Content -->
+      <main class="wiki-content">
+        <header class="wiki-header">
+          <h1>The City of <span class="glossary-term" data-term="frames">Frames</span></h1>
+          <p class="wiki-description">
+            A speculative narrative about attention economy, visual labor, and the resistance of slowness
+          </p>
+        </header>
+
+        <!-- Table of Contents -->
+        <nav class="toc">
+          <div class="toc-title">Contents</div>
+          <ol class="toc-list">
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#world-logic">World Logic & Atmosphere</a></li>
+            <li><a href="#characters">Characters</a></li>
+            <li><a href="#atmosphere">The Atmosphere of a City That Never Stops</a></li>
+            <li><a href="#labor">Labor in an Oscillating World</a></li>
+            <li><a href="#fracture">A Fracture in the Cadence</a></li>
+            <li><a href="#filter">The Temporal Filter</a></li>
+            <li><a href="#slow-seeing">The Practice of Slow Seeing</a></li>
+            <li><a href="#drift">The Drift Movement</a></li>
+            <li><a href="#epilogue">Epilogue</a></li>
+            <li><a href="#theoretical-context">Theoretical Context</a></li>
+            <li><a href="#creator">Creator</a></li>
+            <li><a href="#references">References</a></li>
+          </ol>
+        </nav>
+
+        <!-- Section 1: Overview -->
+        <section id="overview" class="wiki-section">
+          <h2><span class="section-number">1</span> Overview</h2>
+          <div class="section-content">
+            <div class="section-text">
+              <p>
+                Time in this city does not move in seconds but in
+                <strong><span class="glossary-term" data-term="frames">frames</span></strong>. 
+                Every surface—metal, concrete, glass, skin—vibrates with perpetual <span class="glossary-term" data-term="motion">motion</span>. 
+                Billboards inhale and exhale like slow creatures. Floors shimmer with 
+                micro-tremors. Even the air hums with looping animations that never sleep.
+              </p>
+              <p>
+                <span class="glossary-term" data-term="stillness">Stillness</span> is 
+                suspicious here. A frozen image is labeled a <em>"non-productive object"</em> 
+                and quickly replaced by something that moves.
+              </p>
+              <p>
+                Citizens are called <strong>Attention Workers</strong>. 
+                Their value is measured not by what they produce, but by how they see. Each 
+                person carries a daily visual quota: how many <span class="glossary-term" data-term="frames">frames</span> they 
+                <span class="glossary-term" data-term="scroll">scroll</span>, how long they 
+                dwell, how efficiently they transition. <span class="glossary-term" data-term="eyes">Eyes</span> act as currency. Scrolling is 
+                the tax everyone pays to survive.
+              </p>
+              
+              <!-- Clickable detail box -->
+              <div class="click-detail-box" data-detail="quota">
+                <span class="click-icon">+</span>
+                <span>Click to see: Daily Visual Quota breakdown</span>
+              </div>
+              <div class="detail-content" id="detail-quota">
+                <p><strong>Daily Visual Quota (DVQ)</strong></p>
+                <ul>
+                  <li>Minimum scroll distance: 4,800 frames/day</li>
+                  <li>Required dwell events: 120 micro-pauses</li>
+                  <li>Transition efficiency target: 94%</li>
+                </ul>
+              </div>
+
+              <p>
+                In this society, the faster one scrolls, the more valuable one becomes — 
+                until perception itself collapses.
+              </p>
+            </div>
+            <figure class="wiki-figure right">
+              <div class="wiki-image zoomable" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);">
+                <div class="wiki-image-content">
+                  <div class="city-grid-animation"></div>
+                  <span class="zoom-hint">Pinch to zoom</span>
+                </div>
+              </div>
+              <figcaption>
+                The endless motion of the city — every surface pulses with perpetual animation
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- Section 2: World Logic -->
+        <section id="world-logic" class="wiki-section">
+          <h2><span class="section-number">2</span> World Logic & Atmosphere</h2>
+          <ul class="world-logic-list">
+            <li>
+              <strong><span class="glossary-term" data-term="time">Time</span> Unit:</strong>
+              <span class="glossary-term" data-term="frames">Frame</span> = currency of life. The <span class="glossary-term" data-term="city">city</span> 
+              operates on constant visual <span class="glossary-term" data-term="motion">motion</span>.
+            </li>
+            <li>
+              <strong>Law:</strong> If a person or object remains <span class="glossary-term" data-term="stillness">still</span> for 5 seconds, they are 
+              flagged as <em>Inactive <span class="glossary-term" data-term="gaze">Gaze</span></em>. 
+              The system injects new stimuli to restart visual labor.
+            </li>
+            <li>
+              <strong>Inhabitants:</strong> Citizens are trained to maintain Always-On 
+              <span class="glossary-term" data-term="eyes">Eyes</span> via synthetic corneal 
+              implants. <span class="glossary-term" data-term="pause">Blinking</span> is inefficient.
+            </li>
+            <li>
+              <strong>Infrastructure:</strong> <span class="glossary-term" data-term="power">Optic Plants</span> convert 
+              <span class="glossary-term" data-term="gaze">gaze</span> data into 
+              power; streets and walls display continuous media feeds.
+            </li>
+            <li>
+              <strong>Social Class:</strong> "<span class="glossary-term" data-term="filter">Frame Regulators</span>" monitor 
+              gaze velocity; 
+              "<span class="glossary-term" data-term="attention">Attention</span> Workers" 
+              sustain the city's flow.
+            </li>
+          </ul>
+          
+          <!-- Small zoomable diagram -->
+          <div class="zoomable-diagram">
+            <p class="tiny-text">
+              ████ CLASSIFIED ████<br>
+              Gaze Velocity Formula: V = Σ(f×d)/t<br>
+              where f=frames, d=dwell, t=time<br>
+              Minimum threshold: 0.847 GV/s
+            </p>
+            <span class="zoom-hint">Pinch to read</span>
+          </div>
+        </section>
+
+        <!-- Section 3: Characters -->
+        <section id="characters" class="wiki-section">
+          <h2><span class="section-number">3</span> Characters</h2>
+          
+          <h3>Main characters</h3>
+          
+          <div class="character-card clickable" data-character="protagonist">
+            <figure class="wiki-figure small right">
+              <div class="wiki-image character-portrait zoomable" style="background: linear-gradient(180deg, #2d3436 0%, #636e72 100%);">
+                <div class="character-silhouette protagonist"></div>
+                <span class="zoom-hint">Zoom</span>
+              </div>
+              <figcaption>The Protagonist</figcaption>
+            </figure>
+            <h4>The Protagonist (unnamed)</h4>
+            <p>
+              A mid-level <strong><span class="glossary-term" data-term="attention">Attention</span> Worker</strong> who begins experiencing "<span class="glossary-term" data-term="blur">Frame Delay</span>" — 
+              a condition where afterimages persist longer than the regulated 0.3 seconds. Initially 
+              terrified of being flagged as defective, she gradually discovers that her "malfunction" 
+              allows her to perceive the <span class="glossary-term" data-term="city">city</span> differently.
+            </p>
+            <div class="click-detail-box" data-detail="protagonist">
+              <span class="click-icon">+</span>
+              <span>Click for character details</span>
+            </div>
+            <div class="detail-content" id="detail-protagonist">
+              <p><strong>Profile</strong></p>
+              <ul>
+                <li>Age: 28</li>
+                <li>Gaze Velocity Rating: 0.91 (above average)</li>
+                <li>Frame Delay onset: Day 4,847 of employment</li>
+                <li>Status: Under observation</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="character-card">
+            <h4>Vera</h4>
+            <p>
+              A former <strong><span class="glossary-term" data-term="filter">Frame Regulator</span></strong> who defected after discovering classified 
+              data about the long-term effects of perpetual visual labor. She leads the underground 
+              <a href="#drift"><span class="glossary-term" data-term="resistance">Drift Movement</span></a> and serves as the protagonist's mentor.
+            </p>
+          </div>
+
+          <div class="character-card">
+            <h4>Director Lumen</h4>
+            <p>
+              The chief architect of the city's <span class="glossary-term" data-term="attention">attention</span> economy infrastructure. Lumen genuinely 
+              believes that constant visual stimulation is humanity's highest achievement—that 
+              <span class="glossary-term" data-term="stillness">stillness</span> is a form of death.
+            </p>
+          </div>
+
+          <h3>Supporting characters</h3>
+          <ul class="character-list">
+            <li>
+              <strong>The <span class="glossary-term" data-term="time">Archivist</span></strong> — An elderly citizen who secretly maintains a collection 
+              of "frozen <span class="glossary-term" data-term="frames">frames</span>" (photographs)
+            </li>
+            <li>
+              <strong>Unit 7-<span class="glossary-term" data-term="motion">Echo</span></strong> — A malfunctioning Frame Regulator drone that begins 
+              exhibiting behaviors resembling nostalgia
+            </li>
+            <li>
+              <strong>The <span class="glossary-term" data-term="eyes">Child</span></strong> — A young girl born with natural immunity to the corneal 
+              implants, representing hope for a different future
+            </li>
+          </ul>
+        </section>
+
+        <!-- Section 4: Atmosphere -->
+        <section id="atmosphere" class="wiki-section">
+          <h2><span class="section-number">4</span> The Atmosphere of a <span class="glossary-term" data-term="city">City</span> That Never Stops</h2>
+          <p>
+            <span class="glossary-term" data-term="pause">Blinking</span> is considered inefficient. From early childhood, every citizen receives a 
+            <strong>synthetic corneal film</strong>—a soft, transparent layer that keeps the 
+            <span class="glossary-term" data-term="gaze">gaze</span> constantly open. Five seconds of 
+            <span class="glossary-term" data-term="stillness">stillness</span> triggers the 
+            <em>Inactive Gaze</em> alert. The system reacts immediately: injecting micro-stimuli, 
+            shaking a wall-panel, or illuminating a floor path to restart vision.
+          </p>
+          <p>
+            The <span class="glossary-term" data-term="city">city</span> refuses to fall out of <span class="glossary-term" data-term="motion">motion</span>.
+          </p>
+          <p>
+            Districts are ranked by <strong>View Velocity</strong> and <strong>Dwell Density</strong>. 
+            High-performing zones glow in saturated color, circulating more resources. Blocks that 
+            fail to attract <span class="glossary-term" data-term="attention">attention</span> slowly <span class="glossary-term" data-term="blur">dim</span>. If abandonment continues, the entire district fades from the municipal map.
+          </p>
+          
+          <div class="click-detail-box" data-detail="districts">
+            <span class="click-icon">+</span>
+            <span>Click to see: District Ranking System</span>
+          </div>
+          <div class="detail-content" id="detail-districts">
+            <p><strong>Current District Rankings</strong></p>
+            <ol>
+              <li>Luminex Central — 99.2% engagement</li>
+              <li>Scroll Heights — 97.8% engagement</li>
+              <li>The Flicker Zone — 94.1% engagement</li>
+              <li>Dimside — 67.3% engagement (WARNING)</li>
+              <li>Old Static — DISCONTINUED</li>
+            </ol>
+          </div>
+          
+          <p>
+            A neighborhood can disappear simply because no one looked long enough.
+          </p>
+        </section>
+
+        <!-- Section 5: Labor -->
+        <section id="labor" class="wiki-section">
+          <h2><span class="section-number">5</span> Labor in an Oscillating World</h2>
+          <div class="section-content">
+            <div class="section-text">
+              <p>
+                <strong><span class="glossary-term" data-term="filter">Frame Regulators</span></strong> track every citizen's <span class="glossary-term" data-term="scroll">scroll</span> log: the speed of 
+                their swipe, the rhythm of their <span class="glossary-term" data-term="gaze">glances</span>, the depth of each visual <span class="glossary-term" data-term="pause">pause</span>. These 
+                logs flow into <strong><span class="glossary-term" data-term="power">Optic Plants</span></strong>—massive industrial complexes that 
+                convert aggregated gaze data into electrical <span class="glossary-term" data-term="power">power</span>.
+              </p>
+              <p>
+                Transit <span class="glossary-term" data-term="screens">screens</span>, kiosk displays, elevator mirrors—every reflecting surface is designed to capture even 
+                accidental glances. A moment of distraction becomes harvestable labor.
+              </p>
+              <p>
+                The economy runs on visual metabolism. Looking is working. And no one is ever 
+                allowed to close their <span class="glossary-term" data-term="eyes">eyes</span>.
+              </p>
+            </div>
+            <figure class="wiki-figure right">
+              <div class="wiki-image zoomable" style="background: linear-gradient(180deg, #2c3e50 0%, #3498db 100%);">
+                <div class="optic-plant-animation"></div>
+                <span class="zoom-hint">Pinch to zoom</span>
+              </div>
+              <figcaption>
+                An Optic Plant converting gaze data to power
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- Section 6: Fracture -->
+        <section id="fracture" class="wiki-section">
+          <h2><span class="section-number">6</span> A Fracture in the Cadence</h2>
+          <p>
+            One day, a small defect appears in the visual economy. A few <span class="glossary-term" data-term="attention">Attention</span> Workers begin 
+            experiencing "<span class="glossary-term" data-term="blur">Frame Delay</span>"—a perceptual glitch where images persist slightly longer 
+            than intended. Instead of sliding away at 60 FPS, some <span class="glossary-term" data-term="frames">frames</span> 
+            linger, leaving ghostly afterimages. Vision becomes layered. Smooth <span class="glossary-term" data-term="motion">motion</span> turns into 
+            overlapping echoes.
+          </p>
+          <div class="wiki-quote">
+            <p>"I saw her face twice—once as she passed, and again, still there, floating where she used to be."</p>
+            <cite>— Testimony from an Attention Worker experiencing Frame Delay</cite>
+          </div>
+          <p>
+            The authorities dismiss it as optical fatigue. But the affected workers begin to notice 
+            something else. In those brief, lingering <span class="glossary-term" data-term="pause">pauses</span>, they start to see <em>more</em>: 
+            cracks in the walls, sadness in faces, moments the <span class="glossary-term" data-term="city">city</span> never meant to be noticed.
+          </p>
+          
+          <!-- Tiny text requiring zoom -->
+          <div class="zoomable-diagram">
+            <p class="tiny-text">
+              MEDICAL REPORT #4847-B<br>
+              Subject exhibits 0.3s+ afterimage retention<br>
+              Recommended: Immediate corneal recalibration<br>
+              WARNING: Do not expose to static imagery
+            </p>
+            <span class="zoom-hint">Pinch to read classified report</span>
+          </div>
+          
+          <p>
+            <span class="glossary-term" data-term="slow">Slow</span> perception reveals hidden truths.
+          </p>
+        </section>
+
+        <!-- Section 7: Filter -->
+        <section id="filter" class="wiki-section">
+          <h2><span class="section-number">7</span> The <span class="glossary-term" data-term="filter">Temporal Filter</span></h2>
+          <div class="section-content">
+            <div class="section-text">
+              <p>
+                Underground, a secret collective begins crafting a device: the <strong><span class="glossary-term" data-term="filter">Temporal Filter</span></strong>. 
+                It doesn't stop <span class="glossary-term" data-term="motion">motion</span>—it stretches it. When activated, it <span class="glossary-term" data-term="slow">slows</span> the perceived frame 
+                rate to single digits, turning <span class="glossary-term" data-term="blur">blur</span> into clarity and chaos into contemplation.
+              </p>
+              <p>
+                The Filter is dangerous. Prolonged use is said to cause <em>temporal vertigo</em>—a 
+                dissociation from the <span class="glossary-term" data-term="city">city's</span> shared rhythm. Users may forget how to synchronize 
+                with the collective <span class="glossary-term" data-term="gaze">gaze</span>.
+              </p>
+              <p>
+                But for those who try it, even briefly, the effect is irreversible. They can no 
+                longer pretend that speed is beauty.
+              </p>
+              
+              <div class="click-detail-box" data-detail="filter">
+                <span class="click-icon">+</span>
+                <span>Click to see: Temporal Filter specifications</span>
+              </div>
+              <div class="detail-content" id="detail-filter">
+                <p><strong>Temporal Filter v0.7 (Prototype)</strong></p>
+                <ul>
+                  <li>Frame rate reduction: 60fps → 3fps</li>
+                  <li>Afterimage extension: 0.3s → 4.2s</li>
+                  <li>Battery life: 47 minutes</li>
+                  <li>Side effects: Temporal vertigo, nostalgia, clarity</li>
+                </ul>
+              </div>
+            </div>
+            <figure class="wiki-figure right">
+              <div class="wiki-image zoomable" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <div class="filter-device-animation"></div>
+                <span class="zoom-hint">Zoom</span>
+              </div>
+              <figcaption>
+                Schematic of the Temporal Filter device
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- Section 8: Slow Seeing -->
+        <section id="slow-seeing" class="wiki-section">
+          <h2><span class="section-number">8</span> The Practice of <span class="glossary-term" data-term="slow">Slow</span> Seeing</h2>
+          <p>
+            A counter-philosophy begins to spread in whispers: "You don't have to <span class="glossary-term" data-term="gaze">look</span> at everything."
+          </p>
+          <p>
+            Instead of <span class="glossary-term" data-term="scroll">scrolling</span>, some citizens practice <em><span class="glossary-term" data-term="stillness">staying</span></em>. They sit with a single 
+            image until its surface reveals depth. They watch the same corner of a wall for minutes, 
+            finding micro-textures invisible to the scanning <span class="glossary-term" data-term="eyes">eye</span>. This is the art of 
+            <strong><span class="glossary-term" data-term="slow">Slow</span> Seeing</strong>—a radical act of visual disobedience.
+          </p>
+          <p>
+            In a world where <span class="glossary-term" data-term="attention">attention</span> is constantly demanded, withholding it becomes the most powerful form of 
+            <span class="glossary-term" data-term="resistance">resistance</span>.
+          </p>
+          <div class="wiki-quote">
+            <p>"Clarity is not a higher resolution. It is a <span class="glossary-term" data-term="slow">slower</span> one."</p>
+            <cite>— Drift Movement proverb</cite>
+          </div>
+        </section>
+
+        <!-- Section 9: Drift -->
+        <section id="drift" class="wiki-section">
+          <h2><span class="section-number">9</span> The <span class="glossary-term" data-term="resistance">Drift</span> Movement</h2>
+          <p>
+            The underground collective takes a name: <strong>The <span class="glossary-term" data-term="resistance">Drift</span></strong>. They reject the 
+            cult of velocity, choosing instead to wander <span class="glossary-term" data-term="slow">slowly</span>, deliberately, without destination. 
+            Their actions are small but subversive: <span class="glossary-term" data-term="pause">pausing</span> in transit corridors, sitting <span class="glossary-term" data-term="stillness">still</span> in 
+            commercial zones, looking at the sky—a surface with no sponsored content.
+          </p>
+          <p>
+            Their manifesto is simple:
+          </p>
+          <ol class="drift-manifesto">
+            <li>Every <span class="glossary-term" data-term="pause">pause</span> is a protest.</li>
+            <li><span class="glossary-term" data-term="slow">Slowness</span> is a language the <span class="glossary-term" data-term="city">city</span> does not speak.</li>
+            <li>To <span class="glossary-term" data-term="stillness">linger</span> is to disobey.</li>
+          </ol>
+          
+          <div class="click-detail-box" data-detail="drift">
+            <span class="click-icon">+</span>
+            <span>Click to see: Drift Movement membership oath</span>
+          </div>
+          <div class="detail-content" id="detail-drift">
+            <p><em>"I vow to see <span class="glossary-term" data-term="slow">slowly</span>.<br>
+            I vow to resist the <span class="glossary-term" data-term="scroll">scroll</span>.<br>
+            I vow to find <span class="glossary-term" data-term="stillness">stillness</span> in <span class="glossary-term" data-term="motion">motion</span>,<br>
+            and meaning in the <span class="glossary-term" data-term="pause">pause</span>.<br>
+            My <span class="glossary-term" data-term="gaze">gaze</span> is my own."</em></p>
+          </div>
+          
+          <p>
+            They know they cannot stop the <span class="glossary-term" data-term="city">city</span>. But they can remind it—and each other—that another 
+            rhythm is possible.
+          </p>
+        </section>
+
+        <!-- Section 10: Epilogue -->
+        <section id="epilogue" class="wiki-section">
+          <h2><span class="section-number">10</span> Epilogue</h2>
+          <p>
+            One morning, the <span class="glossary-term" data-term="screens">screens</span> flicker. For exactly 3.7 seconds, every display in the <span class="glossary-term" data-term="city">city</span> 
+            freezes. Not a crash—a <span class="glossary-term" data-term="pause">pause</span>. 
+            Millions of <span class="glossary-term" data-term="eyes">eyes</span>, trained to track <span class="glossary-term" data-term="motion">motion</span>, suddenly find nothing to follow.
+          </p>
+          <p>
+            In that <span class="glossary-term" data-term="stillness">silence</span>, people <span class="glossary-term" data-term="gaze">look</span> at each other. Not through <span class="glossary-term" data-term="screens">screens</span>. Not in <span class="glossary-term" data-term="motion">motion</span>. Just <span class="glossary-term" data-term="stillness">still</span>.
+          </p>
+          <p>
+            The freeze ends. The <span class="glossary-term" data-term="city">city</span> resumes. But something lingers—an afterimage not of light, 
+            but of possibility.
+          </p>
+          <p>
+            For the first <span class="glossary-term" data-term="time">time</span> in decades, the city of <span class="glossary-term" data-term="frames">frames</span> 
+            remembers what it means to be <span class="glossary-term" data-term="attention">seen</span>.
+          </p>
+        </section>
+
+        <!-- Section 11: Theoretical Context -->
+        <section id="theoretical-context" class="wiki-section theoretical-context">
+          <h2><span class="section-number">11</span> Theoretical Context</h2>
+          <p class="context-intro">
+            The City of Frames draws on several theoretical frameworks that examine the 
+            relationship between attention, technology, and human experience:
+          </p>
+          <ol class="theory-list">
+            <li>
+              <h4><a href="https://en.wikipedia.org/wiki/N._Katherine_Hayles" target="_blank">N. Katherine Hayles — Hyper and Deep Attention</a></h4>
+              <p>
+                Hayles distinguishes between "hyper <span class="glossary-term" data-term="attention">attention</span>" (rapidly switching focus) and 
+                "deep <span class="glossary-term" data-term="attention">attention</span>" (sustained concentration). The City of <span class="glossary-term" data-term="frames">Frames</span> dramatizes this 
+                tension, imagining a society where hyper attention has become mandatory.
+              </p>
+            </li>
+            <li>
+              <h4><a href="https://en.wikipedia.org/wiki/24/7:_Late_Capitalism_and_the_Ends_of_Sleep" target="_blank">Jonathan Crary — 24/7</a></h4>
+              <p>
+                Crary's analysis of sleeplessness as capitalism's ideal condition directly 
+                influences the <span class="glossary-term" data-term="city">city's</span> "Always-On <span class="glossary-term" data-term="eyes">Eyes</span>" mandate.
+              </p>
+            </li>
+            <li>
+              <h4><a href="https://en.wikipedia.org/wiki/Society_of_the_Spectacle" target="_blank">Guy Debord — Society of the Spectacle</a></h4>
+              <p>
+                Debord's critique of image-mediated social relations provides the political 
+                backdrop. In the City of <span class="glossary-term" data-term="frames">Frames</span>, the spectacle has become infrastructure.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Section 12: Creator -->
+        <section id="creator" class="wiki-section">
+          <h2><span class="section-number">12</span> Creator</h2>
+          <p>
+            <strong>Hyejin</strong> is a media artist and researcher working at the intersection 
+            of speculative fiction, physical computing, and critical interface design.
+          </p>
+          <p>
+            <em>The City of <span class="glossary-term" data-term="frames">Frames</span></em> emerged from her ongoing research into the 
+            phenomenology of <span class="glossary-term" data-term="scroll">scrolling</span>—treating the commonplace gesture not as neutral 
+            navigation but as a form of embodied labor.
+          </p>
+        </section>
+
+        <!-- References -->
+        <section id="references" class="wiki-section references">
+          <h2><span class="section-number">13</span> References</h2>
+          <div class="ref-category">
+            <h3>Primary sources</h3>
+            <ol class="reference-list">
+              <li>Hayles, N. Katherine (2007). "Hyper and Deep Attention".</li>
+              <li>Crary, Jonathan (2013). <em>24/7: Late Capitalism and the Ends of Sleep</em>.</li>
+              <li>Debord, Guy (1967). <em>La Société du spectacle</em>.</li>
+              <li>Odell, Jenny (2019). <em>How to Do Nothing</em>.</li>
+            </ol>
+          </div>
+          <div class="ref-category">
+            <h3>See also</h3>
+            <ul class="see-also-list">
+              <li><a href="https://en.wikipedia.org/wiki/Attention_economy" target="_blank">Attention economy</a></li>
+              <li><a href="https://en.wikipedia.org/wiki/Doomscrolling" target="_blank">Doomscrolling</a></li>
+              <li><a href="https://en.wikipedia.org/wiki/Slow_movement_(culture)" target="_blank">Slow movement</a></li>
+            </ul>
+          </div>
+        </section>
+      </main>
+
+      <!-- Sidebar Infobox -->
+      <aside class="wiki-sidebar">
+        <div class="infobox">
+          <div class="infobox-title">The City of <span class="glossary-term" data-term="frames">Frames</span></div>
+          <div class="infobox-image">
+            <div class="infobox-emblem zoomable">
+              <div class="emblem-animation"></div>
+              <span class="zoom-hint">Zoom</span>
+            </div>
+          </div>
+          <table class="infobox-table">
+            <tr>
+              <th>Type</th>
+              <td>Interactive installation</td>
+            </tr>
+            <tr>
+              <th>Creator</th>
+              <td><a href="#creator">Hyejin</a></td>
+            </tr>
+            <tr>
+              <th>Year</th>
+              <td>2025</td>
+            </tr>
+            <tr>
+              <th>Themes</th>
+              <td>
+                <span class="glossary-term" data-term="attention">Attention</span> economy<br/>
+                Visual labor<br/>
+                <span class="glossary-term" data-term="slow">Slowness</span>
+              </td>
+            </tr>
+            <tr>
+              <th>Key concepts</th>
+              <td>
+                Attention Workers<br/>
+                <span class="glossary-term" data-term="filter">Frame Regulators</span><br/>
+                <span class="glossary-term" data-term="filter">Temporal Filter</span><br/>
+                <span class="glossary-term" data-term="resistance">Drift Movement</span>
+              </td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="infobox narrative-arc">
+          <div class="infobox-title">Narrative Arc</div>
+          <ol class="narrative-arc-list">
+            <li>
+              <strong>Equilibrium</strong><br/>
+              <span>The <span class="glossary-term" data-term="city">city</span> thrives on <span class="glossary-term" data-term="motion">motion</span>; <span class="glossary-term" data-term="attention">attention</span> equals survival.</span>
+            </li>
+            <li>
+              <strong>Disruption</strong><br/>
+              <span>A "<span class="glossary-term" data-term="blur">Frame Delay</span>" spreads — people begin to see lingering afterimages.</span>
+            </li>
+            <li>
+              <strong><span class="glossary-term" data-term="resistance">Resistance</span></strong><br/>
+              <span>A secret collective develops the <span class="glossary-term" data-term="filter">Temporal Filter</span>.</span>
+            </li>
+            <li>
+              <strong>Transformation</strong><br/>
+              <span>The <span class="glossary-term" data-term="city">city</span> experiences its first sanctioned <span class="glossary-term" data-term="pause">pause</span>.</span>
+            </li>
+          </ol>
+        </div>
+
+        <div class="infobox characters-box">
+          <div class="infobox-title">Main Characters</div>
+          <ul class="characters-list">
+            <li><a href="#characters">The Protagonist</a> — <span class="glossary-term" data-term="attention">Attention</span> Worker</li>
+            <li><a href="#characters">Vera</a> — <span class="glossary-term" data-term="resistance">Drift</span> Movement leader</li>
+            <li><a href="#characters">Director Lumen</a> — System architect</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <script src="reader.js"></script>
+  </body>
+</html>

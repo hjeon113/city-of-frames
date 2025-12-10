@@ -1,0 +1,950 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Google Sans Flex", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-optical-sizing: auto;
+  background: #f8f9fa;
+  color: #202122;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+/* ================================
+   FIXED HEADER - Gesture Guide
+   ================================ */
+
+.fixed-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  z-index: 100;
+  padding: 12px 20px 8px;
+  text-align: center;
+}
+
+.gesture-bar {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 6px;
+}
+
+.gesture-bar .gesture-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #54595d;
+}
+
+.gesture-bar .gesture-icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gesture-bar .gesture-icon.line::before {
+  content: '';
+  width: 16px;
+  height: 2px;
+  background: #202122;
+}
+
+.gesture-bar .gesture-icon.circle::before {
+  content: '';
+  width: 14px;
+  height: 14px;
+  border: 2px solid #202122;
+  border-radius: 50%;
+}
+
+.gesture-bar .gesture-icon.dot::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  background: #202122;
+  border-radius: 50%;
+}
+
+.gesture-bar .gesture-icon.slit::before {
+  content: '';
+  width: 12px;
+  height: 12px;
+  border: 2px solid #202122;
+}
+
+.gesture-note {
+  font-size: 11px;
+  color: #999;
+  margin: 0;
+}
+
+/* ================================
+   SHORT INTRO
+   ================================ */
+
+.intro-section {
+  padding: 80px 20px 30px;
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.intro-title {
+  font-size: 32px;
+  font-weight: 300;
+  color: #202122;
+  margin-bottom: 8px;
+}
+
+.intro-subtitle {
+  font-size: 14px;
+  color: #72777d;
+  margin-bottom: 20px;
+}
+
+.intro-text {
+  font-size: 14px;
+  color: #54595d;
+  line-height: 1.7;
+}
+
+/* ================================
+   WIKI CONTAINER
+   ================================ */
+
+.wiki-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 30px;
+  padding: 20px;
+}
+
+@media (max-width: 900px) {
+  .wiki-container {
+    grid-template-columns: 1fr;
+  }
+
+  .wiki-sidebar {
+    order: -1;
+  }
+}
+
+/* ================================
+   WIKI CONTENT
+   ================================ */
+
+.wiki-content {
+  background: #fff;
+  border: 1px solid #a2a9b1;
+  padding: 20px 30px 40px;
+}
+
+/* ================================
+   WIKI HEADER
+   ================================ */
+
+.wiki-header {
+  border-bottom: 1px solid #a2a9b1;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.wiki-header h1 {
+  font-size: 28px;
+  font-weight: 400;
+  color: #000;
+  line-height: 1.3;
+  margin-bottom: 5px;
+}
+
+.wiki-description {
+  font-size: 13px;
+  color: #54595d;
+  font-style: normal;
+}
+
+/* ================================
+   TABLE OF CONTENTS
+   ================================ */
+
+.toc {
+  background: #f8f9fa;
+  border: 1px solid #a2a9b1;
+  padding: 10px 15px;
+  margin-bottom: 25px;
+  display: inline-block;
+  min-width: 200px;
+}
+
+.toc-title {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.toc-list {
+  font-size: 13px;
+  padding-left: 25px;
+  margin-top: 8px;
+}
+
+.toc-list li {
+  margin: 4px 0;
+}
+
+.toc-list a {
+  color: #3366cc;
+  text-decoration: none;
+}
+
+.toc-list a:hover {
+  text-decoration: underline;
+}
+
+/* ================================
+   WIKI SECTIONS
+   ================================ */
+
+.wiki-section {
+  margin-bottom: 25px;
+}
+
+.wiki-section h2 {
+  font-size: 22px;
+  font-weight: 400;
+  color: #000;
+  border-bottom: 1px solid #a2a9b1;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+.wiki-section h3 {
+  font-size: 18px;
+  font-weight: 400;
+  color: #000;
+  border-bottom: 1px solid #eaecf0;
+  padding-bottom: 3px;
+  margin: 20px 0 12px;
+}
+
+.wiki-section h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #202122;
+  margin: 15px 0 8px;
+}
+
+.section-number {
+  color: #54595d;
+  margin-right: 8px;
+}
+
+.wiki-section p {
+  font-size: 14px;
+  margin-bottom: 12px;
+  text-align: left;
+}
+
+.wiki-section strong {
+  font-weight: 600;
+}
+
+.wiki-section em {
+  font-style: italic;
+}
+
+/* ================================
+   LINKS - Regular hyperlinks (blue)
+   ================================ */
+
+.wiki-section a,
+.see-also a,
+.toc-list a,
+.infobox-table a,
+.characters-list a,
+.theory-list a {
+  color: #3366cc;
+  text-decoration: none;
+}
+
+.wiki-section a:hover,
+.see-also a:hover,
+.toc-list a:hover,
+.infobox-table a:hover,
+.characters-list a:hover,
+.theory-list a:hover {
+  text-decoration: underline;
+}
+
+/* ================================
+   GLOSSARY TERMS - Hover interaction (neon pink)
+   ================================ */
+
+.glossary-term {
+  color: #ff1493;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.glossary-term:hover {
+  text-decoration: underline;
+}
+
+/* Floating images on hover */
+.glossary-floating-img {
+  position: fixed;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  z-index: 9999;
+  opacity: 0;
+  transform: scale(0.5) rotate(0deg);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+  background: #fff;
+}
+
+.glossary-floating-img.visible {
+  opacity: 1;
+}
+
+/* ================================
+   CLICK DETAIL BOXES
+   ================================ */
+
+.click-detail-box {
+  background: #f0f7ff;
+  border: 1px solid #3366cc;
+  border-radius: 4px;
+  padding: 10px 15px;
+  margin: 15px 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: #3366cc;
+  transition: background 0.2s;
+}
+
+.click-detail-box:hover {
+  background: #e0efff;
+}
+
+.click-detail-box:active {
+  background: #cce0ff;
+}
+
+.click-icon {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #3366cc;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.detail-content {
+  display: none;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 15px;
+  margin: -5px 0 15px 0;
+  font-size: 13px;
+}
+
+.detail-content.visible {
+  display: block;
+}
+
+.detail-content ul,
+.detail-content ol {
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+.detail-content li {
+  margin: 4px 0;
+}
+
+/* ================================
+   ZOOMABLE ELEMENTS
+   ================================ */
+
+.zoomable {
+  position: relative;
+}
+
+.zoom-hint {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  font-size: 10px;
+  padding: 3px 8px;
+  border-radius: 3px;
+  pointer-events: none;
+}
+
+.zoomable-diagram {
+  background: #1a1a2e;
+  border-radius: 4px;
+  padding: 20px;
+  margin: 15px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.tiny-text {
+  font-size: 6px;
+  color: rgba(255,255,255,0.7);
+  font-family: monospace;
+  line-height: 1.4;
+  margin: 0;
+  user-select: none;
+}
+
+.zoomable-diagram .zoom-hint {
+  bottom: 5px;
+  right: 5px;
+}
+
+/* ================================
+   WIKI FIGURES & IMAGES
+   ================================ */
+
+.section-content {
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  gap: 20px;
+  align-items: start;
+}
+
+.wiki-figure {
+  margin: 0;
+}
+
+.wiki-figure.right {
+  float: right;
+  margin: 0 0 15px 20px;
+  max-width: 220px;
+}
+
+.wiki-figure.small {
+  max-width: 150px;
+}
+
+.wiki-figure.small .wiki-image {
+  height: 180px;
+}
+
+.wiki-image {
+  width: 100%;
+  height: 180px;
+  border: 1px solid #c8ccd1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.wiki-image-content {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* City Grid Animation */
+.city-grid-animation {
+  position: absolute;
+  inset: 0;
+  background: 
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 20px 20px;
+  animation: gridPulse 2s ease-in-out infinite;
+}
+
+.city-grid-animation::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 40%, rgba(52, 152, 219, 0.3) 0%, transparent 50%),
+              radial-gradient(circle at 70% 60%, rgba(155, 89, 182, 0.3) 0%, transparent 50%);
+  animation: colorShift 4s ease-in-out infinite;
+}
+
+@keyframes gridPulse {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+@keyframes colorShift {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+/* Optic Plant Animation */
+.optic-plant-animation {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.optic-plant-animation::before {
+  content: '⚡';
+  font-size: 48px;
+  animation: powerPulse 1s ease-in-out infinite;
+}
+
+@keyframes powerPulse {
+  0%, 100% { transform: scale(1); opacity: 0.7; }
+  50% { transform: scale(1.2); opacity: 1; }
+}
+
+/* Filter Device Animation */
+.filter-device-animation {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.filter-device-animation::before {
+  content: '';
+  width: 60px;
+  height: 60px;
+  border: 3px solid rgba(255,255,255,0.5);
+  border-radius: 50%;
+  animation: filterSpin 3s linear infinite;
+}
+
+.filter-device-animation::after {
+  content: '';
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-radius: 50%;
+  animation: filterSpin 2s linear infinite reverse;
+}
+
+@keyframes filterSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Character Silhouette */
+.character-silhouette {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.character-silhouette::before {
+  content: '';
+  width: 50px;
+  height: 50px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 50%;
+}
+
+.character-silhouette::after {
+  content: '';
+  position: absolute;
+  width: 30px;
+  height: 60px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 10px 10px 0 0;
+  margin-top: 70px;
+}
+
+figcaption {
+  padding: 8px;
+  font-size: 12px;
+  color: #54595d;
+  line-height: 1.4;
+  text-align: center;
+  background: #f8f9fa;
+  border: 1px solid #c8ccd1;
+  border-top: none;
+}
+
+@media (max-width: 700px) {
+  .section-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .wiki-figure.right {
+    float: none;
+    margin: 15px 0;
+    max-width: 100%;
+  }
+}
+
+/* ================================
+   WIKI QUOTE
+   ================================ */
+
+.wiki-quote {
+  border-left: 3px solid #c8ccd1;
+  padding: 10px 20px;
+  margin: 20px 0 20px 20px;
+  background: #f8f9fa;
+}
+
+.wiki-quote p {
+  margin: 0;
+  font-size: 14px;
+  color: #202122;
+  font-style: italic;
+}
+
+.wiki-quote cite {
+  display: block;
+  font-size: 12px;
+  color: #54595d;
+  margin-top: 8px;
+  font-style: normal;
+}
+
+/* ================================
+   CHARACTER CARDS
+   ================================ */
+
+.character-card {
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.character-card h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 8px;
+}
+
+.character-list {
+  padding-left: 25px;
+  font-size: 14px;
+}
+
+.character-list li {
+  margin: 8px 0;
+}
+
+/* ================================
+   WORLD LOGIC LIST
+   ================================ */
+
+.world-logic-list {
+  padding-left: 20px;
+  font-size: 14px;
+}
+
+.world-logic-list li {
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+/* ================================
+   DRIFT MANIFESTO
+   ================================ */
+
+.drift-manifesto {
+  padding-left: 25px;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.drift-manifesto li {
+  margin: 8px 0;
+}
+
+/* ================================
+   THEORETICAL CONTEXT
+   ================================ */
+
+.theoretical-context .context-intro {
+  font-style: italic;
+  color: #54595d;
+  margin-bottom: 15px;
+}
+
+.theory-list {
+  padding-left: 20px;
+  counter-reset: none;
+}
+
+.theory-list li {
+  margin-bottom: 20px;
+}
+
+.theory-list h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #202122;
+  margin-bottom: 6px;
+}
+
+.theory-list p {
+  font-size: 13px;
+  color: #54595d;
+  line-height: 1.6;
+}
+
+/* ================================
+   REFERENCES
+   ================================ */
+
+.references .ref-category {
+  margin-bottom: 20px;
+}
+
+.references .ref-category h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #54595d;
+  margin-bottom: 8px;
+  border-bottom: 1px dotted #c8ccd1;
+  padding-bottom: 4px;
+}
+
+.references ul,
+.references ol {
+  padding-left: 25px;
+  font-size: 13px;
+}
+
+.references li {
+  margin: 4px 0;
+}
+
+.reference-list {
+  font-size: 12px;
+  color: #54595d;
+}
+
+.reference-list li {
+  margin: 8px 0;
+}
+
+.see-also-list {
+  padding-left: 25px;
+  font-size: 14px;
+}
+
+.see-also-list li {
+  margin: 5px 0;
+}
+
+.references a[target="_blank"]::after {
+  content: " ↗";
+  font-size: 10px;
+  color: #72777d;
+}
+
+/* ================================
+   SIDEBAR INFOBOX
+   ================================ */
+
+.wiki-sidebar {
+  align-self: start;
+}
+
+.infobox {
+  background: #f8f9fa;
+  border: 1px solid #a2a9b1;
+  font-size: 13px;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.infobox-title {
+  background: #cce0f4;
+  padding: 8px 10px;
+  font-weight: 600;
+  font-size: 14px;
+  text-align: center;
+  border-bottom: 1px solid #a2a9b1;
+}
+
+.infobox-image {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #c8ccd1;
+}
+
+.infobox-emblem {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  padding: 30px 20px;
+  border-radius: 2px;
+  position: relative;
+}
+
+.emblem-animation {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto;
+  border: 2px solid rgba(255,255,255,0.5);
+  border-radius: 50%;
+  position: relative;
+  animation: emblemPulse 2s ease-in-out infinite;
+}
+
+.emblem-animation::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 50%;
+  animation: emblemSpin 4s linear infinite;
+}
+
+@keyframes emblemPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes emblemSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.infobox-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.infobox-table tr {
+  border-bottom: 1px solid #c8ccd1;
+}
+
+.infobox-table tr:last-child {
+  border-bottom: none;
+}
+
+.infobox-table th {
+  background: #eaecf0;
+  padding: 6px 10px;
+  text-align: left;
+  font-weight: 600;
+  width: 35%;
+  vertical-align: top;
+}
+
+.infobox-table td {
+  padding: 6px 10px;
+  vertical-align: top;
+}
+
+/* ================================
+   NARRATIVE ARC INFOBOX
+   ================================ */
+
+.narrative-arc {
+  margin-top: 15px;
+}
+
+.narrative-arc-list {
+  padding: 10px 10px 10px 25px;
+  margin: 0;
+  font-size: 12px;
+}
+
+.narrative-arc-list li {
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+.narrative-arc-list strong {
+  color: #202122;
+}
+
+.narrative-arc-list span {
+  color: #54595d;
+}
+
+/* ================================
+   CHARACTERS BOX
+   ================================ */
+
+.characters-box .characters-list {
+  padding: 10px;
+  margin: 0;
+  list-style: none;
+  font-size: 12px;
+}
+
+.characters-box .characters-list li {
+  padding: 5px 0;
+  border-bottom: 1px dotted #c8ccd1;
+}
+
+.characters-box .characters-list li:last-child {
+  border-bottom: none;
+}
+
+/* ================================
+   RESPONSIVE
+   ================================ */
+
+@media (max-width: 600px) {
+  .fixed-header {
+    padding: 8px 10px 6px;
+  }
+  
+  .gesture-bar {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .gesture-bar .gesture-item {
+    font-size: 11px;
+  }
+  
+  .intro-section {
+    padding: 70px 15px 20px;
+  }
+  
+  .intro-title {
+    font-size: 26px;
+  }
+  
+  .wiki-content {
+    padding: 15px 20px 30px;
+  }
+  
+  .see-also-list {
+    columns: 1;
+  }
+}
